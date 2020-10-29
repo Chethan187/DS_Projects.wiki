@@ -1,7 +1,9 @@
 ReLu and SoftMax                            
 
 If you are new in exploring neural network concepts, ever wondered why use ReLu in input layer and SoftMax in output layer? but not the other way around? 
+
 Here is why: 
+
 ReLu 
 ReLu is non-linear and differentiable algorithm. It does not allow all the neurons in the hidden layers to be active. For any negative value of x, the derivative is 0 and for any positive value the value is passed as it is. 
  
