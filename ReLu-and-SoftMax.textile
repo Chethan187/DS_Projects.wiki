@@ -6,7 +6,6 @@ ReLu
 ReLu is non-linear and differentiable algorithm. It does not allow all the neurons in the hidden layers to be active. For any negative value of x, the derivative is 0 and for any positive value the value is passed as it is. 
  
 o	Equation: f(x) = max(0,x) where x is Wx + b (w = weigths, b = bias) 
-o	Range: (0, + )
 o	Experiment:
 	What happens when you have x = -10? you get 0
 	What happened when you have x = 0? You get 0 
