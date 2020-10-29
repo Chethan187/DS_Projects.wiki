@@ -33,6 +33,7 @@ AB_model = AB_model.fit(x_train, y_train)
 *learning_rate = Shrinks the contribution of each tree based on value defined 
 
 Bagging Classifier 
+
 Leverages bootstrap procedure to separate training data into different random subsamples. For prediction, bagging classifier will use the prediction with the most votes from each model to product its output and a bagging regression will take average of all the models to product the output. 
 Code:
 from sklearn.ensemble import BaggingClassifier
@@ -42,6 +43,7 @@ BC_model = BC_model.fit(x_train, y_train)
 *max_sample = Number of samples to draw from x to train each base estimator
 
 Gradient Boost Classifier 
+
 An addictive training free classification method where tress are built in series and compared to each other based on mathematically derived score of splits. The trees are compared based on weighted leaf scores within each leaf. 
 Code:
 from sklearn.ensemble import GradientBoostingClassifier 
