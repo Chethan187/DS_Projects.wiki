@@ -2,7 +2,7 @@ Opinion from team of experts would yield better results, giving us confidence co
 
 Here are the few popular techniques.                                                                                                                    
 
-Decision Tree                                                                                                                                          
+((*Decision Tree                                                                                                                                          *))
 A flowchart-like tree structure where an internal node represents feature, the branch represents a decision rule and each leaf node represents the outcome. Repetitively divides the working area into sub part by identifying lines. 
 Code:
 from sklearn.tree import DecisionTreeClassifier 
