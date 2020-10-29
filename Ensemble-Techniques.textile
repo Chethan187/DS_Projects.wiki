@@ -2,7 +2,8 @@ Opinion from team of experts would yield better results, giving us confidence co
 
 Here are the few popular techniques.                                                                                                                    
 
-Decision Tree                                                                                                                                          
+Decision Tree     
+                                                                                                                                     
 A flowchart-like tree structure where an internal node represents feature, the branch represents a decision rule and each leaf node represents the outcome. Repetitively divides the working area into sub part by identifying lines. 
 Code:
 from sklearn.tree import DecisionTreeClassifier 
@@ -12,6 +13,7 @@ DT_model = DT_model.fit(x_train, y_train)
 *entropy helps in getting purity of the classification 
 
 Random Forest 
+
 A meta-estimator that fits a number of decision tree classifiers on various sub-samples of the datasets and uses averaging to improve the predictive accuracy and control over-fitting. 
 Code:
 from sklearn.ensemble import RandomForestClassifier
@@ -21,6 +23,7 @@ RF_model = RF_model.fit(x_train, y_train)
 *n_estimator = Number of base estimators in the ensemble
 
 Adaboost Classifier
+
 A method that converts weak learners to strong learners. Boosting Algorithms adds iterations of the model sequentially, adjusting weights of the weak learners along the way. Reducing the bias from the model and typically improves the accuracy. 
 Code:
 from sklearn.ensemble import AdaBoostClassifier
