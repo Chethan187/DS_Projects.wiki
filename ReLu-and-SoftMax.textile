@@ -20,7 +20,9 @@ else:
       return 0 
 
 It needs to turn the values to 0 for x less than or equal to 0, creating sparse representations. This has important implications in back-propagation while training the data, making it computationally efficient. Does not work on any probability function like in SoftMax. 
+
 SoftMax
+
 SoftMax function is a multinomial logistic classifier, i.e it can handle multiple classes. Since it helps in classifying the data into multiple classes, it is typically used in last layer (output layer) of the neural network. The output would be probabilities of each datapoint belonging to a particular class. 
 
 Function:
