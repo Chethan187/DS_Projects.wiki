@@ -60,7 +60,7 @@ models.sort_values(by='Score', ascending = False)
 
 Models	Score                                                                                                                                          
 Bagging 	0.905                                                                                                                                           
-GradientBoost	0.904                                                                                                                                  
-RandomForest	0.888
-Adaboost	0.888
-DecisionTree	0.874
+GradientBoost	0.904                                                                                                                                                                                                                                                                    
+RandomForest	0.888                                                                                                                                  
+Adaboost	0.888                                                                                                                                   
+DecisionTree	0.874                                                                                                                                  
