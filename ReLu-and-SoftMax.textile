@@ -1,4 +1,5 @@
-ReLu and SoftMax 
+ReLu and SoftMax                            
+
 If you are new in exploring neural network concepts, ever wondered why use ReLu in input layer and SoftMax in output layer? but not the other way around? 
 Here is why: 
 ReLu 
