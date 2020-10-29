@@ -58,9 +58,9 @@ Print and compare the results
 models = pd.DataFrame({'Models': ['GradientBoost', 'Bagging', 'Adaboost', 'DecisionTree', 'RandomForest'], 'Score': ['GradientBoost', 'Bagging', 'Adaboost', 'DecisionTree', 'RandomForest']}) 
 models.sort_values(by='Score', ascending = False)
 
-Models	Score
-Bagging	0.905
-GradientBoost	0.904
+Models	Score                                                                                                                                          
+Bagging 	0.905                                                                                                                                           
+GradientBoost	0.904                                                                                                                                  
 RandomForest	0.888
 Adaboost	0.888
 DecisionTree	0.874
