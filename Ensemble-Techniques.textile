@@ -45,7 +45,7 @@ from sklearn.ensemble import GradientBoostingClassifier
 GBC_model = GradientBoostingClassifier(n_estimators = 100, learning_rate = 0.1)
 GBC_model = GBC_model.fit(x_train, y_train) 
 
-Evaluate the score for each of the above model using cross_val_score 
+Evaluate the score for each of the above model using cross_val_score: 
 
 from Sklearn.model_selection import cross_val_score 
 
@@ -60,7 +60,7 @@ Print and compare the results
 models = pd.DataFrame({'Models': ['GradientBoost', 'Bagging', 'Adaboost', 'DecisionTree', 'RandomForest'], 'Score': ['GradientBoost', 'Bagging', 'Adaboost', 'DecisionTree', 'RandomForest']}) 
 models.sort_values(by='Score', ascending = False)
 
-Models	Score                                                                                                                                          
+Models	        Score                                                                                                                                          
 Bagging 	0.905                                                                                                                                           
 GradientBoost	0.904                                                                                                                                                                                                                                                                    
 RandomForest	0.888                                                                                                                                  
