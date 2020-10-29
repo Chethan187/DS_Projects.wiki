@@ -1,4 +1,5 @@
 Opinion from team of experts would yield better results, giving us confidence compared to single person’s opinion. That exactly ‘Ensemble Techniques’ would do. A methodology where multiple models are built and results are combined from each model giving us improved outcomes. 
+
 Here are the few popular techniques.                                                                                                                    
 
 Decision Tree                                                                                                                                          
